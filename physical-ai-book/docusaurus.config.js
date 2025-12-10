@@ -15,7 +15,7 @@ const config = {
   url: 'https://mrfaizee12.github.io',
 
   // ✅ Your correct base URL for the repo
-  baseUrl: '/Hackathon_Phsyical_AI_book/',
+  baseUrl: '/',
 
   // ✅ Your GitHub username and repo
   organizationName: 'mrfaizee12',
